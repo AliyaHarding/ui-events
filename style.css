@@ -101,11 +101,31 @@ a[href="#design"] {
 /* Hieronder komen jouw animaties en stijlen */
 
 .scale {
-  scale: 2;
+  animation: scale-pulse 380ms ease-in-out;
+}
+
+@keyframes scale-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  40% {
+    transform: scale(1.25);
+  }
 }
 
 .translate {
-  transform: translate(0, -50px);
+  animation: translate-lift 450ms ease-in-out;
+}
+
+@keyframes translate-lift {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-24px);
+  }
 }
 
 .shake {

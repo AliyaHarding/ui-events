@@ -47,6 +47,9 @@ function scaleToggle(){
   frontendLink.classList.toggle('scale')
 }
 
+// Verwijder de klasse na afloop, zodat de animatie opnieuw kan starten.
+frontendLink.addEventListener('animationend', scaleToggle)
+
 // --------
 
 // Zoek de link die naar #and verwijst.
@@ -59,6 +62,9 @@ function translateToggle(){
   // Voeg de CSS-klasse 'translate' toe als die ontbreekt, of verwijder die als ze aanwezig is.
   andLink.classList.toggle('translate')
 }
+
+// Verwijder de klasse na afloop, zodat de animatie opnieuw kan starten.
+andLink.addEventListener('animationend', translateToggle)
 
 // -------
 
