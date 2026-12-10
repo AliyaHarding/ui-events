@@ -59,3 +59,19 @@ function translateToggle(){
   // Voeg de CSS-klasse 'translate' toe als die ontbreekt, of verwijder die als ze aanwezig is.
   andLink.classList.toggle('translate')
 }
+
+// -------
+
+// Zoek de link die naar #development verwijst.
+let developmentLink = document.querySelector('a[href="#development"]')
+
+// Voer shakeToggle uit wanneer iemand op de link klikt.
+developmentLink.addEventListener('click', shakeToggle)
+
+function shakeToggle(){
+  // Voeg de CSS-klasse 'shake' toe als die ontbreekt, of verwijder die als ze aanwezig is.
+  developmentLink.classList.toggle('shake')
+}
+
+// Verwijder de klasse 'shake' na afloop van de animatie, zodat die bij de volgende klik opnieuw kan starten.
+developmentLink.addEventListener('animationend', shakeToggle)
