@@ -123,3 +123,21 @@ function rotateLink(){
 // Verwijder de klasse na afloop, zodat de animatie opnieuw kan starten.
 theLink.addEventListener('animationend', rotateLink)
 
+// -----------
+
+// Zoek de link die naar #flow verwijst.
+let flowLink = document.querySelector('a[href="#flow"]')
+
+// Bij mousedown op de link voegt flipFlow de klasse 'flip' toe.
+flowLink.addEventListener('mousedown', flipFlow)
+
+function flipFlow(){
+  flowLink.classList.add('flip')
+}
+
+// Bij mouseup verwijdert resetFlow de klasse 'flip', ook als de aanwijzer naast de link staat.
+document.addEventListener('mouseup', resetFlow)
+
+function resetFlow(){
+  flowLink.classList.remove('flip')
+}
