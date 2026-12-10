@@ -141,3 +141,32 @@ document.addEventListener('mouseup', resetFlow)
 function resetFlow(){
   flowLink.classList.remove('flip')
 }
+
+// -----------
+
+// Zoek de link die naar #user verwijst.
+let userLink = document.querySelector('a[href="#user"]')
+
+// Luister op de hele pagina naar het loslaten van een toets.
+document.addEventListener('keyup', changeUserColor)
+
+function changeUserColor(event){
+  let letter = event.key.toLowerCase()
+
+  // Geef de link een kleur bij de letters u, s, e en r.
+  if (letter === 'u') {
+    userLink.style.color = '#3f00ff' // Ultramarine
+  }
+
+  if (letter === 's') {
+    userLink.style.color = 'skyblue'
+  }
+
+  if (letter === 'e') {
+    userLink.style.color = '#50c878' // Emerald
+  }
+
+  if (letter === 'r') {
+    userLink.style.color = 'red'
+  }
+}
