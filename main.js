@@ -34,6 +34,7 @@ designLink.addEventListener('animationend', jumpHandler)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 // scaleLink.classList.toggle...
 
+// --------
 
 // Zoek de link die naar #frontend verwijst.
 let frontendLink = document.querySelector('a[href="#frontend"]')
@@ -44,4 +45,17 @@ frontendLink.addEventListener('click', scaleToggle)
 function scaleToggle(){
   // Voeg de CSS-klasse 'scale' toe als die ontbreekt, of verwijder die als ze aanwezig is.
   frontendLink.classList.toggle('scale')
+}
+
+// --------
+
+// Zoek de link die naar #and verwijst.
+let andLink = document.querySelector('a[href="#and"]')
+
+// Voer translateToggle uit wanneer iemand op de link klikt.
+andLink.addEventListener('click', translateToggle)
+
+function translateToggle(){
+  // Voeg de CSS-klasse 'translate' toe als die ontbreekt, of verwijder die als ze aanwezig is.
+  andLink.classList.toggle('translate')
 }
