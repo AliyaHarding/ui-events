@@ -35,10 +35,13 @@ designLink.addEventListener('animationend', jumpHandler)
 // scaleLink.classList.toggle...
 
 
+// Zoek de link die naar #frontend verwijst.
 let frontendLink = document.querySelector('a[href="#frontend"]')
 
+// Voer scaleToggle uit wanneer iemand op de link klikt.
 frontendLink.addEventListener('click', scaleToggle)
 
 function scaleToggle(){
+  // Voeg de CSS-klasse 'scale' toe als die ontbreekt, of verwijder die als ze aanwezig is.
   frontendLink.classList.toggle('scale')
 }
