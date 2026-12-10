@@ -66,7 +66,7 @@ function translateToggle(){
 let developmentLink = document.querySelector('a[href="#development"]')
 
 // Voer shakeToggle uit wanneer iemand op de link klikt.
-developmentLink.addEventListener('click', shakeToggle)
+developmentLink.addEventListener('dblclick', shakeToggle)
 
 function shakeToggle(){
   // Voeg de CSS-klasse 'shake' toe als die ontbreekt, of verwijder die als ze aanwezig is.
