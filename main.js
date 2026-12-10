@@ -107,3 +107,19 @@ function changeFixText(){
   // Vervang de zichtbare tekst van de link.
   fixLink.textContent = 'ALIYA!'
 }
+
+// -----------
+
+// Zoek de link die naar #the verwijst.
+let theLink = document.querySelector('a[href="#the"]')
+
+// Start de draai-animatie wanneer de muis de link verlaat.
+theLink.addEventListener('mouseout', rotateLink)
+
+function rotateLink(){
+  theLink.classList.add('rotate')
+}
+
+// Verwijder de klasse na afloop, zodat de animatie opnieuw kan starten.
+theLink.addEventListener('animationend', rotateLink)
+

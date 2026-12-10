@@ -162,3 +162,26 @@ a[href="#design"] {
 li a.focus {
   background-color: var(--highlight-secondary);
 }
+
+.rotate {
+  animation: rotate 500ms ease-in-out;
+}
+
+a[href="#flow"] {
+  transform: perspective(20rem) rotateY(0deg);
+  transition: transform 300ms ease-in-out;
+}
+
+a[href="#flow"].flip {
+  transform: perspective(20rem) rotateY(180deg);
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
