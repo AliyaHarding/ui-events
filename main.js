@@ -94,3 +94,16 @@ function focusToggle(){
   // Voeg de CSS-klasse 'focus' toe als die ontbreekt, of verwijder die als ze aanwezig is.
   sprint5Link.classList.toggle('focus')
 }
+
+// -----------
+
+// Zoek de link die naar #fix verwijst.
+let fixLink = document.querySelector('a[href="#fix"]')
+
+// Voer changeFixText uit wanneer de muis op de link komt.
+fixLink.addEventListener('mouseover', changeFixText)
+
+function changeFixText(){
+  // Vervang de zichtbare tekst van de link.
+  fixLink.textContent = 'ALIYA!'
+}
