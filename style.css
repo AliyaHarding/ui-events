@@ -133,3 +133,8 @@ a[href="#design"] {
     transform: translateY(0);
   }
 }
+
+
+li a.focus {
+  background-color: var(--highlight-secondary);
+}

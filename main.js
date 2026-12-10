@@ -75,3 +75,16 @@ function shakeToggle(){
 
 // Verwijder de klasse 'shake' na afloop van de animatie, zodat die bij de volgende klik opnieuw kan starten.
 developmentLink.addEventListener('animationend', shakeToggle)
+
+// -----------
+
+// Zoek de link die naar #sprint-5 verwijst.
+let sprint5Link = document.querySelector('a[href="#sprint-5"]')
+
+// Voer focusToggle uit wanneer de link focus krijgt, bijvoorbeeld met Tab.
+sprint5Link.addEventListener('click', focusToggle)
+
+function focusToggle(){
+  // Voeg de CSS-klasse 'focus' toe als die ontbreekt, of verwijder die als ze aanwezig is.
+  sprint5Link.classList.toggle('focus')
+}
