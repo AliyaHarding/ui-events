@@ -84,3 +84,7 @@ a[href="#design"] {
 
 
 /* Hieronder komen jouw animaties en stijlen */
+
+.scale{
+  scale: 2;
+}

@@ -33,3 +33,12 @@ designLink.addEventListener('animationend', jumpHandler)
 
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 // scaleLink.classList.toggle...
+
+
+let frontendLink = document.querySelector('a[href="#frontend"]')
+
+frontendLink.addEventListener('click', scaleToggle)
+
+function scaleToggle(){
+  frontendLink.classList.toggle('scale')
+}
